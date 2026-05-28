@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Net Worth Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Net Worth Tracker</h1>
+
+  <button id="theme-button">Toggle Dark Mode </button>
+
+  <div class="section">
+    <h2>Add Asset</h2>
+
+    <input type="text" id="asset-name" placeholder="Asset name">
+    
+    <input type="number" id="asset-value" placeholder="Value">
+
+    <button id="asset-button">Add Asset</button>
+  </div>
+
+  <div class="section">
+    <h2>Assets</h2>
+
+    <ul id="asset-list"></ul>
+
+    <h3 id="total-assets">Total Assets: $0</h3>
+  </div>
+
+  <div class="section">
+  <h2>Add Debt</h2>
+
+  <input type="text" id="debt-name" placeholder="Debt name">
+
+  <input type="number" id="debt-value" placeholder="Amount">
+
+  <button id="debt-button">Add Debt</button>
+</div>
+
+<div class="section">
+  <h2>Debts</h2>
+
+  <ul id="debt-list"></ul>
+
+  <h3 id="total-debts">Total Debts: $0</h3>
+</div>
+
+<div class="section">
+  <h2>Summary</h2>
+
+  <h3 id="net-worth">Net Worth: $0</h3>
+</div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
